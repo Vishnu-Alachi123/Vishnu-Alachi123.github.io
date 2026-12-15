@@ -1,6 +1,6 @@
 {
   "available": true,
-  "totalContributions": 478,
+  "totalContributions": 471,
   "weeks": [
     [
       {
@@ -1929,6 +1929,11 @@
     [
       {
         "date": "2026-12-13",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-14",
         "count": 0,
         "level": 0
       }
